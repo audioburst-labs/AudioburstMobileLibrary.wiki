@@ -1,9 +1,11 @@
-## Prerequisites
+[Android](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Getting-started#android)
 
-### Audioburst API key
+[iOS](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Getting-started#ios)
+
+# Audioburst API key
 The library requires an application key that can be obtained via [Audioburst Publishers](https://publishers.audioburst.com/).
 
-## Android
+# Android
 This guide is a quick walkthrough to add AudioburstMobileLibrary to an Android app. We recommend Android Studio as the development environment for building an app with the AudioburstMobileLibrary.
 
 ## Add AudioburstMobileLibrary to your app
@@ -52,9 +54,12 @@ audioburstLibrary.setAudioburstUserID("EXISTING_AUDIOBURST_API_USER_ID")
     }
 ```
 
+
+# iOS
+
 This guide is a quick walkthrough to add AudioburstMobileLibrary to an iOS app. We recommend XCode as the development environment for building an app with the AudioburstMobileLibrary.
 
-### Requirements
+## Requirements
 
 - iOS 12.0+
 - Xcode 11
