@@ -1,7 +1,7 @@
 # Android
 ```kotlin
 audioburstLibrary.getPlaylists()
-    .onData { playlists ->
+    .onData { playlistInfos ->
         // Display available playlists
     }
     .onError { error -> 
@@ -12,7 +12,7 @@ audioburstLibrary.getPlaylists()
 # iOS
 ## Get all available playlists
 ```swift
-audioburstLibrary.getPlaylists { playlists in
+audioburstLibrary.getPlaylists { playlistInfos in
     // Display available playlists
 } onError: { errorType in
     // Handle error
@@ -20,4 +20,4 @@ audioburstLibrary.getPlaylists { playlists in
 ```
 
 ## Objects
-Learn more about Playlist object
+[Learn more about PlaylistInfo object](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#playlistinfo)
