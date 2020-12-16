@@ -19,5 +19,5 @@ audioburstLibrary.getPlaylists { playlistInfos in
 }
 ```
 
-## Objects
+## References
 [Learn more about PlaylistInfo object](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#playlistinfo)
