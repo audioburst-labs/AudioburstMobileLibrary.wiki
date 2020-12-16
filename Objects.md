@@ -80,3 +80,9 @@
 | sourceId | Int | Id of source of the key |
 | position | Int | Position of the key in list |
 | selected | Boolean | Information if the key is selected |
+
+# PlaybackState
+| Key             | Value type      | Value description                         |
+|-----------------|-----------------|-------------------------------------------|
+| url | String | Url of the media that currently is being played |
+| positionMillis | Long | Current media position in milliseconds |
