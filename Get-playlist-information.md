@@ -1,6 +1,6 @@
 # Android
 ```kotlin
-audioburstLibrary.getPlaylist(playlistItem)
+audioburstLibrary.getPlaylist(playlistInfo)
     .onData { playlist ->
         // Build your playback queue by using list of Bursts
     }
