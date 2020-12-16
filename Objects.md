@@ -24,7 +24,7 @@
 | source | [BurstSource](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#burstsource) | Burst source information |
 | shareUrl | String | Generated url that can be used to share this burst |
 | keywords | Array of String | List of keywords in the burst |
-| isAdAvailable | Boolean | Informs if you can get advertisement for the burst | 
+| isAdAvailable | Boolean | Information if you can get advertisement for the burst | 
 ## BurstSource
 | Key             | Value type      | Value description                         |
 |-----------------|-----------------|-------------------------------------------|
