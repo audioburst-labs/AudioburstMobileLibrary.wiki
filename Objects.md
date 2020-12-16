@@ -4,7 +4,7 @@
 | id              | String          | Id of Playlist                            |
 | name            | String          | Name of Playlist                          |
 | query           | String          | The query that was used for searching     |
-| bursts          | Array of [Burst](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#burst)  | List of bursts that composes the response |
+| bursts          | Array of [Burst](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#burst)  | List of bursts that composes the response |
 | playerSessionId | PlayerSessionId | Unique id of the Playlist                 |
 
 # Burst
@@ -13,7 +13,7 @@
 | id | String | Burst id |
 | title | String | The burst title |
 | creationDate | String | Burst creation date in iso8601 |
-| duration | [Duration](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#duration) | Duration of burst |
+| duration | [Duration](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#duration) | Duration of burst |
 | sourceName | String | Source name |
 | category | Optional String | Category burst is classified for |
 | playlistId | Long | The query id that was made for this response |
@@ -21,7 +21,7 @@
 | streamUrl | Optional String | Url of this burst in HLS format |
 | audioUrl | String | Url of this burst in mp3 format |
 | imageUrls | Array of String | Array of Urls for an image corresponding to the burst |
-| source | [BurstSource](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#burstsource) | Burst source information |
+| source | [BurstSource](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#burstsource) | Burst source information |
 | shareUrl | String | Generated url that can be used to share this burst |
 | keywords | Array of String | List of keywords in the burst |
 | isAdAvailable | Boolean | Information if you can get advertisement for the burst | 
@@ -31,7 +31,7 @@
 | sourceName | String| Source name |
 | sourceType | Optional String | Source Type: Radio or Podcast |
 | showName | String | Show name of the burst |
-| durationFromStart | [Duration](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#duration) | Burst start time in source |
+| durationFromStart | [Duration](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#duration) | Burst start time in source |
 | audioUrl | Optional String | Source audio file url |
 ## Duration
 | Key             | Value type      | Value description                         |
@@ -43,7 +43,7 @@
 | Key             | Value type      | Value description                         |
 |-----------------|-----------------|-------------------------------------------|
 | isReady | Boolean | Informs if the playlist is ready or it is still loading |
-| playlist | [Playlist](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#playlist) | Requested playlist |
+| playlist | [Playlist](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#playlist) | Requested playlist |
 
 # PlaylistInfo
 | Key             | Value type      | Value description                         |
@@ -62,7 +62,7 @@
 | userId | String | Id of the user whose those preferences are |
 | location | Optional String | Geolocation of to the source |
 | sourceType | String | Type of the source |
-| preferences | Array of [Preference](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#preference) | List of the user preferences |
+| preferences | Array of [Preference](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#preference) | List of the user preferences |
 ## Preference
 | Key             | Value type      | Value description                         |
 |-----------------|-----------------|-------------------------------------------|
@@ -70,7 +70,7 @@
 | source | String | Source of the preference |
 | take | Int |  |
 | offer | Int |  |
-| keys | Array of [Key](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/_new#key) | List of keys of the preference |
+| keys | Array of [Key](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#key) | List of keys of the preference |
 ## Key
 | Key             | Value type      | Value description                         |
 |-----------------|-----------------|-------------------------------------------|
