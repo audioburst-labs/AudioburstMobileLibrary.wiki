@@ -71,6 +71,7 @@
 | take | Int |  |
 | offer | Int |  |
 | keys | Array of [Key](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects#key) | List of keys of the preference |
+| iconUrl | Optional String | Url of the corresponding icon |
 ## Key
 | Key             | Value type      | Value description                         |
 |-----------------|-----------------|-------------------------------------------|
