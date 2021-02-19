@@ -6,5 +6,6 @@
 * [Get advertisement url](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Get-advertisement-url)
 * [Manage user preferences](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Manage-user-preferences)
 * [Get Personalized Playlist using async](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Get-Personalized-Playlist-using-async)
+* [Pass recorded PCM file](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Pass-recorded-PCM-file)
 3. [Inform library about current playback state](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Inform-library-about-current-playback-state)
 4. [Objects](https://github.com/audioburst-labs/AudioburstMobileLibrary/wiki/Objects)
