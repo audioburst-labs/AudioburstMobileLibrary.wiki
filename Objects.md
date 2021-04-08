@@ -53,6 +53,7 @@
 | name | String | Name of the playlist |
 | description | String | Description of the playlist |
 | image | String | Url for an image corresponding to the playlist |
+| squareImage | String | Url for a squared image corresponding to the playlist |
 | url | String | Url that can be used to retrieve playlist information |
 
 # UserPreferences
